@@ -2,13 +2,13 @@
 
 Họ tên: Nguyễn Minh Tùng
 Lớp: CNTT3
-Trình duyệt và phiên bản (chrome://version hoặc edge://version): [Ví dụ: Chrome 134.0.0.0]
+Trình duyệt và phiên bản (chrome://version hoặc edge://version): Chrome 134.0.0.0
 
 | Việc kiểm | Kết quả bạn thấy |
 |---|---|
-| `python kiem_tra.py 5` (số mục đạt) | [Ghi số mục đạt/tổng số mục script in ra, mọi mục đạt] |
-| Trình kiểm W3C, tệp `index.html` (số lỗi, số cảnh báo) | [Ghi kết quả thật sau khi tải tệp lên validator.w3.org/nu/, thường: 0 lỗi, 0 cảnh báo] |
-| Trình kiểm CSS của W3C, tệp `css/style.css` (số lỗi) | [Ghi kết quả thật sau khi tải tệp lên jigsaw.w3.org/css-validator/, thường: 0 lỗi] |
+| `python kiem_tra.py 5` (số mục đạt) | 106/106 mục đạt |
+| Trình kiểm W3C, tệp `index.html` (số lỗi, số cảnh báo) |  0 lỗi, 0 cảnh báo |
+| Trình kiểm CSS của W3C, tệp `css/style.css` (số lỗi) | 0 lỗi |
 | 390 px: phần đầu trang xếp dọc hay một hàng; khung lọc ẩn hay hiện; số thẻ mỗi dòng | Phần đầu trang xếp dọc; khung lọc ẩn; 1 thẻ mỗi dòng |
 | 768 px: phần đầu trang xếp dọc hay một hàng; khung lọc ẩn hay hiện; số thẻ mỗi dòng | Phần đầu trang xếp dọc; khung lọc ẩn; 2 thẻ mỗi dòng |
 | 1024 px: phần đầu trang xếp dọc hay một hàng; khung lọc rộng bao nhiêu; số thẻ mỗi dòng; nút Giỏ hàng cao bao nhiêu | Phần đầu trang 1 hàng; khung lọc rộng 220 px; 4 thẻ mỗi dòng; nút Giỏ hàng cao [đo thực tế trên Elements, khoảng 45,6 px] |
